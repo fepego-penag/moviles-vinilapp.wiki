@@ -3,6 +3,7 @@
 * [Backlog de producto](Backlog-de-producto)
 -------
 #### Sprint 1
+* [Evidencia: primera reunion](https://youtu.be/IEyxslci_AI)
 -------
 #### Sprint 2
 -------
