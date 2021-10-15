@@ -1,4 +1,4 @@
-### Contrato de Equipo
+
 
 ## Acuerdos
 
