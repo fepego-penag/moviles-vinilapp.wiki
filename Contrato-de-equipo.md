@@ -18,6 +18,6 @@ Nos basaremos en algunas prácticas de scrum:
 ## Gitflow
 Se consideran los siguientes acuerdos para el manejo de Gitflow
 * Cada feature debe ser nombrado con el issue key de Jira. (ej; feature/MAV-8)
-* Los commits deben seguir el siguiente formato: <issue-key>: <commit-message>.  (ej: MAV-8: lista de coleccionistas agregadas)
+* Los commits deben seguir el siguiente formato: < issue-key >:< commit-message >.  (ej: MAV-8: lista de coleccionistas agregadas)
 * Los features deben ser integrados por medio de PR y aprobados por al menos dos integrantes del grupo. La integraión se debe realizar siguiendo la modalidad “squash and merge”.
 
