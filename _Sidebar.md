@@ -1,6 +1,6 @@
 #### Inception
 * [Contrato de equipo](Contrato-de-equipo)
-* [Backlog de producto](Backlog-de-producto)
+* [Backlog de producto](https://team-1618171700159.atlassian.net/jira/software/projects/MAV/boards/6/backlog)
 * [Evidencia: primera reunion](https://youtu.be/IEyxslci_AI)
 * [Mapa de HU](https://miro.com/app/board/o9J_lqLPL5A=/?invite_link_id=182636757994)
 -------
