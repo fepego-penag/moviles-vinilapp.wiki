@@ -6,6 +6,7 @@
 * [Evidencia: segunda reunion](https://youtu.be/mu899w19qGQ)
 -------
 #### Sprint 1
+* [Evidencia: primera reunion](https://www.youtube.com/watch?v=7P-g1SVrXXI)
 -------
 #### Sprint 2
 -------
