@@ -6,6 +6,7 @@
 * [Evidencia: segunda reunion](https://youtu.be/mu899w19qGQ)
 -------
 #### Sprint 1
+* [Retrospectiva de Inception](https://miro.com/app/board/o9J_lofqVC8=/)
 * [Evidencia: primera reunion](https://www.youtube.com/watch?v=7P-g1SVrXXI)
 -------
 #### Sprint 2
