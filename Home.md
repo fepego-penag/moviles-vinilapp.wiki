@@ -1,3 +1,11 @@
+# ATENCIÓN
+
+La documentación de este proyecto se traslado al siguiente repositorio. 
+https://github.com/jarvux/moviles-vinilapp/wiki
+
+Este repositorio no será actualizado pues toda la documentación y proyecto se manejaran y actualizaran desde el repositorio que se indica arriba.
+
+
 # Proyecto Vinilos
 Repositorio y documentación del proyecto Vinilos.
 
